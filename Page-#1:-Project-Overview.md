@@ -9,7 +9,7 @@
 - Miguel Rosa (2849121R)
 
 
-## 1. Introduction
+## 1.1 Introduction
 
 ### Project Overview
 
@@ -22,7 +22,7 @@ The purpose of this document is to provide a comprehensive overview of the Traff
 ---
 ---
 
-## 2. Project Phases
+## 1.2 Project Phases
 
 #### 1. Requirements Gathering and Analysis
 
