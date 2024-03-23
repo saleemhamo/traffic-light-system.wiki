@@ -1,4 +1,4 @@
-# 1 UML Use Case Diagrams
+# 1. UML Use Case Diagrams
 
 #### Actors
 1. **Main System (Central Controller)**
@@ -37,25 +37,25 @@
 
 ---
 
-#2 User Stories
+# 2. User Stories
 
 User stories describe the various scenarios in which the traffic light control system will be used, from the perspectives of different stakeholders.
 
 ---
 
-#3 State Machine Representation
+# 3. State Machine Representation
 
 This section provides the state machine diagrams, showing the different states of the traffic light control system and transitions between them.
 
 ---
 
-#4 Sequence Diagrams
+# 4. Sequence Diagrams
 
 Sequence diagrams depict the sequence of operations in the traffic light control system, outlining the flow of control from one component to another.
 
 ---
 
-#5 Class Diagrams
+# 5. Class Diagrams
 
 Class diagrams provide an overview of the system's structure, showing the classes, their attributes, and the relationships between them.
 
