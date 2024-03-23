@@ -8,20 +8,6 @@
 - Alexandru-Mihai Sava (2955854S)
 - Miguel Rosa (2849121R)
 
-*Date: March 24, 2024*
-
-## Contents
-
-1. [Introduction](#1-introduction)
-    - [Project Overview](#11-project-overview)
-    - [Document Purpose](#12-document-purpose)
-2. [Project Phases](#2-project-phases)
-    - [Requirements Gathering and Analysis](#21-requirements-gathering-and-analysis)
-    - [System Design](#22-system-design)
-    - [Implementation](#23-implementation)
-    - [Testing](#24-testing)
-    - [Deployment](#25-deployment)
-    - [Maintenance and Support](#26-maintenance-and-support)
 
 ## 1. Introduction
 
