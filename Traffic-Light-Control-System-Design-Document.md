@@ -77,7 +77,29 @@ This final phase involves regular maintenance and updates to the system, as well
 
 ### 3.1 UML Use Case Diagrams
 
-This section provides the UML use case diagrams, illustrating the interactions between users and the traffic light control system.
+#### Main Components and Actors:
+
+1. Main System (Central Controller): Orchestrates the operation of the subsystems and manages the state transitions.
+* Actions: Activate/Deactivate subsystems, Check initial state, Run subsystems in separate threads.
+
+2. Cars Traffic Light System (Sub System): Controls the traffic lights for cars.
+* Actions: TurnGreen, TurnRed.
+
+3. Pedestrians Traffic Light System (Sub System): Controls the traffic lights for pedestrians.
+* Actions: TurnGreen, TurnRed.
+
+4. Checking System (Sub System): Monitors and detects motion of cars and pedestrians.
+* Actions: CheckCarsMotion, CheckPedestriansMotion, CallPassedCallbacks.
+
+5. Warning System (Sub System): Issues warnings or alerts based on system states or detections.
+* Actions: Activate, Deactivate.
+
+6. Pedestrians: Individuals looking to cross the street.
+* Actions: Press crossing button, Wait, Cross street.
+
+7. Sensors: Detect the presence of cars and pedestrians.
+* Actions: Detect presence.
+
 
 ### 3.2 User Stories
 
