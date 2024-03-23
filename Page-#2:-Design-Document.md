@@ -39,7 +39,42 @@
 
 # 2. User Stories
 
-User stories describe the various scenarios in which the traffic light control system will be used, from the perspectives of different stakeholders.
+
+## Pedestrian Stories
+
+- **Crossing Request**
+  - *As a pedestrian, I want to press the crossing button so that the traffic lights can create a safe moment for me to cross the street.*
+
+- **Cross Safely**
+  - *As a pedestrian, I want to be notified by a clear signal when it's safe to cross so that I can get to the other side of the road without harm.*
+
+- **Immediate Crossing on Low Traffic**
+  - *As a pedestrian waiting at a less busy intersection, I want the system to allow me to cross sooner if there's no oncoming traffic, so that I don't have to wait unnecessarily.*
+
+## Main System Stories
+
+- **System Initialization**
+  - *As the Main System, I want to perform a self-check and load all necessary configurations on startup so that I can ensure reliable operation throughout the day.*
+
+- **Manage Traffic Light Control**
+  - *As the Main System, I want to control the traffic lights based on the time of the day and pedestrian requests so that I can balance the flow of cars and pedestrian safety efficiently.*
+
+- **Detect Pedestrian Presence**
+  - *As the Main System, I want to automatically detect when pedestrians are waiting to cross so that I can adjust the traffic lights without needing a manual button press, improving the experience for pedestrians.*
+
+- **Activate Warning System**
+  - *As the Main System, I want to activate a warning system if pedestrians attempt to cross during unsafe times so that I can enhance pedestrian safety.*
+
+## Sensor System Stories
+
+- **Motion Detection**
+  - *As a sensor system, I want to accurately detect the motion of cars and pedestrians so that the Main System can make informed decisions about traffic light changes.*
+
+## Warning System Stories
+
+- **Alert for Safety**
+  - *As the Warning System, I want to issue alerts when pedestrians are in danger or crossing unsafely so that I can prevent accidents and encourage safe crossing practices.*
+
 
 ---
 
