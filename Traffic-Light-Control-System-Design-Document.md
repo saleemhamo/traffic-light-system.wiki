@@ -1,5 +1,3 @@
-# Traffic Light Control System Design Document
-
 *Project for ENG5220: Real Time Embedded Programming*
 
 **Team Number:** 4
