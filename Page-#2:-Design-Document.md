@@ -11,7 +11,7 @@
 
 #### Use Cases
 
-##### 1. System Initialization
+-##### 1. System Initialization
 - **Actor:** Main System
 - **Description:** Initializes and sets the initial states for all traffic lights and subsystems.
 
