@@ -1,6 +1,32 @@
 # 3.1 Hardware Setup
 
-This section details the hardware components used in the traffic light control system, including specifications and setup instructions.
+The hardware setup steps are detailed below:
+
+The goal is to mimic the Traffic light systems in the United Kingdom; 2 LEDs red and green for the pedestrian traffic light system, 3 LEDs red, yellow and green for the car traffic light system, also a push button to switch between state (i.e. permission to proceed for the pedestrians and stopping the vehicles). 
+However, to make this traffic system smart, throughout the operation of the traffic light system, the checking system ultrasonic sensors are employed to detect motion and a camera to identify the cars (to make sure that the motion detected is a car’s). The ultrasonic sensors are always on to check if a pedestrian is crossing the road, and if there is a car picked up by the ultrasonic sensor and the camera, the warning system made up of red LEDs and a buzzer to alarm the pedestrian visually and aurally are activated to avoid missing the alarms if the pedestrian is looking at his phone or has earbuds or headphones on. At the same time, the cars' traffic light system turns to the warning phase (yellow) and then the stopping phase (red). The following steps are implemented to develop the hardware for this project.
+
+Firstly, the pinouts used were based on the Raspberry Pi model and the library used and was obtained from https://pinout.xyz/
+![image](https://github.com/saleemhamo/traffic-light-system/assets/147757303/a1faf4b0-2760-47ac-aee5-ddcae4f1f719)
+
+Secondly, a schematic of the model was developed following the following steps:
+1)	Installed KiCad
+2)	Created a new schematic
+3)	Imported Raspberry Pi symbol from the symbol library to the schematic
+4)	Imported red and green LEDs from the symbol library for both traffic pole and pedestrian pole 
+5)	Imported yellow LED from the symbol library for traffic pole.
+6)	LEDs need 330Ω resistors
+7)	Imported the Ultrasonic sensor HC-SR04 component
+8)	Imported additional two resistors with values 330 Ω and 470 Ω resistances for the connection to the echo pin in the HC-SR04
+9)	Imported the buzzer to the schematic
+10)	Imported a push button switch for the pedestrian pole 
+11)	Imported a resistor with a value of 270 Ω for the switch
+12)	Connected the components to the Raspberry Pi and the connections were as follows:
+![image](https://github.com/saleemhamo/traffic-light-system/assets/147757303/72ae4596-0521-44be-a6bc-63c559e05481)
+
+However, since the symbol of the Raspberry Pi model and the library used was not available on KiCad, the incorrect GPIO pins were used just to demonstrate the idea and avoid complicated connections in the schematic.
+
+Lastly, the pins used for the physical implementation are listed in the table below:
+![image](https://github.com/saleemhamo/traffic-light-system/assets/147757303/59220fb2-3a5f-4605-8c3c-5a09f935aae6)
 
 # 3.2 Software Development
 
