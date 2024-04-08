@@ -40,14 +40,14 @@
 # 2. State Machine Representation
 
 
-## States:
+## States
 
 - Cars Green / Checking
 - Cars Green
 - Ped Green
 - Warning On
 
-## Transitions:
+## Transitions
 
 - Pedestrians Button Pressed -> (Not Safe) -> Cars Green
 - Cars Green / Checking -> (Safe) -> Ped Green
