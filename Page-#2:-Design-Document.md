@@ -11,27 +11,27 @@
 
 ## Use Cases
 
-*##### 1. System Initialization
+1. System Initialization
 - **Actor:** Main System
 - **Description:** Initializes and sets the initial states for all traffic lights and subsystems.
 
--##### 2. Subsystem Management
+2. Subsystem Management
 - **Actor:** Main System
 - **Description:** Activate or deactivate any of the subsystems at any time.
 
--##### 3. Traffic Light Control
+3. Traffic Light Control
 - **Actors:** Main System, Cars Traffic Light System, Pedestrians Traffic Light System
 - **Description:** Manage the state of traffic lights for cars and pedestrians, ensuring they operate in a mutually exclusive manner.
 
--##### 4. Motion Detection and Management
+4. Motion Detection and Management
 - **Actors:** Main System, Checking System, Sensors
 - **Description:** Monitor for car and pedestrian motion, and adjust traffic light states or other responses based on detected motion.
 
--##### 5. Warning and Alert Activation
+5. Warning and Alert Activation
 - **Actors:** Main System, Warning System
 - **Description:** Activate or deactivate the Warning System based on traffic conditions and system inputs.
 
--##### 6. Crossing the Street
+6. Crossing the Street
 - **Actors:** Pedestrians, Pedestrians Traffic Light System
 - **Description:** Pedestrians request to cross the street, wait for the green signal, and then cross when safe.
 
