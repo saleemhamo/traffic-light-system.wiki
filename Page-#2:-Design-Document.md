@@ -1,4 +1,28 @@
-# 1. UML Use Case Diagrams
+# 1. State Machine Representation
+
+
+## States:
+
+- Cars Green / Checking
+- Cars Green
+- Ped Green
+- Warning On
+
+## Transitions:
+
+- Pedestrians Button Pressed -> (Not Safe) -> Cars Green
+- Cars Green / Checking -> (Safe) -> Ped Green
+- Ped Green -> (Timeout) -> Cars Green
+- Cars Green -> (Timeout) -> Warning On
+- Warning On -> (Pedestrians Motion Detection) -> Cars Green
+- Warning On -> (Cars Motion Detected) -> Ped Green
+
+
+![states](https://github.com/saleemhamo/traffic-light-system/assets/55649338/59fd70ec-f954-4d01-84db-044c74601eaa)
+
+---
+
+# 2. UML Use Case Diagrams
 
 ## Actors
 1. **Main System (Central Controller)**
@@ -37,7 +61,7 @@
 
 ---
 
-# 2. User Stories
+# 3. User Stories
 
 
 ## Pedestrian Stories
@@ -74,32 +98,6 @@
 
 - **Alert for Safety**
   - *As the Warning System, I want to issue alerts when pedestrians are in danger or crossing unsafely so that I can prevent accidents and encourage safe crossing practices.*
-
-
----
-
-# 3. State Machine Representation
-
-
-## States:
-
-- Cars Green / Checking
-- Cars Green
-- Ped Green
-- Warning On
-
-## Transitions:
-
-- Pedestrians Button Pressed -> (Not Safe) -> Cars Green
-- Cars Green / Checking -> (Safe) -> Ped Green
-- Ped Green -> (Timeout) -> Cars Green
-- Cars Green -> (Timeout) -> Warning On
-- Warning On -> (Pedestrians Motion Detection) -> Cars Green
-- Warning On -> (Cars Motion Detected) -> Ped Green
-
-
-![states](https://github.com/saleemhamo/traffic-light-system/assets/55649338/59fd70ec-f954-4d01-84db-044c74601eaa)
-
 
 ---
 
