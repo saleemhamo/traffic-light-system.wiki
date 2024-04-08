@@ -80,7 +80,26 @@
 
 # 3. State Machine Representation
 
-This section provides the state machine diagrams, showing the different states of the traffic light control system and transitions between them.
+
+## States:
+
+- Cars Green / Checking
+- Cars Green
+- Ped Green
+- Warning On
+
+## Transitions:
+
+- Pedestrians Button Pressed -> (Not Safe) -> Cars Green
+- Cars Green / Checking -> (Safe) -> Ped Green
+- Ped Green -> (Timeout) -> Cars Green
+- Cars Green -> (Timeout) -> Warning On
+- Warning On -> (Pedestrians Motion Detection) -> Cars Green
+- Warning On -> (Cars Motion Detected) -> Ped Green
+
+
+![states](https://github.com/saleemhamo/traffic-light-system/assets/55649338/59fd70ec-f954-4d01-84db-044c74601eaa)
+
 
 ---
 
