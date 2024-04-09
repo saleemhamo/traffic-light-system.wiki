@@ -42,14 +42,19 @@ In developing the CrossGuard traffic light management system, we employed an Agi
 
 The software development process was initiated with a `cmake_minimum_required` version of 3.10 to ensure compatibility and ease of setup across development environments. The project, named CrossGuard, is structured with modern C++17 standards to leverage the latest language features for improved performance and reliability.
 
-We utilized the `FetchContent` module of CMake to manage external content. Notably, the CPR library, a C++ HTTP/REST client, was integrated via a Git submodule, fetching the latest master branch. It is recommended to lock the CPR version to a specific release tag in production to ensure consistency.
+The development of the CrossGuard traffic light system leveraged a variety of libraries to ensure robust operation and facilitate a range of functionalities. 
 
-Our application's structure includes various directories for actuators, sensors, models, and utility functions, enabling a modular design. The `add_executable` function is used to compile the source code into the main executable, CrossGuard.
+Key Libraries and Tools Used:
 
-For the hardware-specific components, conditional compilation is used to include the `pigpio` library for GPIO manipulation on the Raspberry Pi, which is a critical part of our hardware interaction layer.
+- **C++ Standard Library**: Utilizing C++17 for its modern features and improvements, enabling more efficient and safer code.
+- **CPR (C++ Requests)**: A modern C++ library for making HTTP/REST requests, which was included via CMake's `FetchContent`. It allows seamless communication over the network, vital for remote monitoring and control aspects of the system.
+- **pigpio**: This library is critical for interfacing with the GPIO pins on the Raspberry Pi, enabling the system to interact with hardware components such as sensors and actuators.
 
-Testing is an integral component of our development cycle, facilitated by the Boost Unit Test Framework. We've ensured the availability of Boost either through local installation or by fetching and compiling the library within our CMake configuration. Custom functions such as `add_hardware_test` and `add_unit_test` abstract the test creation process, allowing for efficient generation of test suites for both hardware and non-hardware components.
+During development, to accommodate and simulate the hardware interaction in non-Raspberry Pi environments, we implemented stub files. These stubs mimic the behavior of the Raspberry Pi's hardware interfaces, allowing developers to write and test their code on different platforms without needing actual Raspberry Pi hardware.
 
-As a best practice, tests are enabled via `enable_testing()` in CMake, making use of CTest to organize the test cases effectively.
+One of the pivotal features of CrossGuard is its integration with **Firebase and Firestore for real-time data management and logging**. While the specific library used for Firebase communication is not detailed in the provided CMakeLists.txt, typically, a Firebase C++ SDK or a REST API wrapper is utilized for such tasks. This allows CrossGuard to send and receive real-time updates from the Firestore database, which is instrumental in monitoring traffic flow, logging system activities, and potentially receiving configuration updates or other commands remotely.
 
-Overall, our development process is comprehensive, integrating modern C++ practices, effective library management, and thorough testing strategies to deliver a robust and reliable traffic light management system.
+The Firestore database offers a flexible, scalable database for mobile, web, and server development from Firebase and Google Cloud. In CrossGuard, Firestore plays a crucial role in storing and syncing traffic data in real time, which is essential for analytics and adaptive traffic management features of the system.
+
+By employing these libraries, CrossGuard ensures a high level of functionality and adaptability, necessary for modern traffic management systems.
+
