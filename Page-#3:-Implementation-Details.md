@@ -54,7 +54,5 @@ During development, to accommodate and simulate the hardware interaction in non-
 
 One of the pivotal features of CrossGuard is its integration with **Firebase and Firestore for real-time data management and logging**. While the specific library used for Firebase communication is not detailed in the provided CMakeLists.txt, typically, a Firebase C++ SDK or a REST API wrapper is utilized for such tasks. This allows CrossGuard to send and receive real-time updates from the Firestore database, which is instrumental in monitoring traffic flow, logging system activities, and potentially receiving configuration updates or other commands remotely.
 
-The Firestore database offers a flexible, scalable database for mobile, web, and server development from Firebase and Google Cloud. In CrossGuard, Firestore plays a crucial role in storing and syncing traffic data in real time, which is essential for analytics and adaptive traffic management features of the system.
-
 By employing these libraries, CrossGuard ensures a high level of functionality and adaptability, necessary for modern traffic management systems.
 
