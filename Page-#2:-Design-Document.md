@@ -35,6 +35,9 @@
 - **Actors:** Pedestrians, Pedestrians Traffic Light System
 - **Description:** Pedestrians request to cross the street, wait for the green signal, and then cross when safe.
 
+![UML](https://github.com/saleemhamo/traffic-light-system/assets/55649338/d0109a61-e70e-49bb-ae24-50a611a8d9de)
+
+
 ---
 
 # 2. State Machine Representation
