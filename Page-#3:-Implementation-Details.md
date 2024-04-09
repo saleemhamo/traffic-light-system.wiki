@@ -38,4 +38,18 @@ Lastly, the pins used for the physical implementation are listed in the table be
 
 # 3.2 Software Development
 
-Here, the software development process is outlined, including the programming languages used, libraries, and development tools
+In developing the CrossGuard traffic light management system, we employed an Agile methodology to maintain flexibility and adaptability in our workflow. Our tasks and sprints were managed using a Kanban board, which can be accessed [here](https://github.com/users/saleemhamo/projects/2/views/1).
+
+The software development process was initiated with a `cmake_minimum_required` version of 3.10 to ensure compatibility and ease of setup across development environments. The project, named CrossGuard, is structured with modern C++17 standards to leverage the latest language features for improved performance and reliability.
+
+We utilized the `FetchContent` module of CMake to manage external content. Notably, the CPR library, a C++ HTTP/REST client, was integrated via a Git submodule, fetching the latest master branch. It is recommended to lock the CPR version to a specific release tag in production to ensure consistency.
+
+Our application's structure includes various directories for actuators, sensors, models, and utility functions, enabling a modular design. The `add_executable` function is used to compile the source code into the main executable, CrossGuard.
+
+For the hardware-specific components, conditional compilation is used to include the `pigpio` library for GPIO manipulation on the Raspberry Pi, which is a critical part of our hardware interaction layer.
+
+Testing is an integral component of our development cycle, facilitated by the Boost Unit Test Framework. We've ensured the availability of Boost either through local installation or by fetching and compiling the library within our CMake configuration. Custom functions such as `add_hardware_test` and `add_unit_test` abstract the test creation process, allowing for efficient generation of test suites for both hardware and non-hardware components.
+
+As a best practice, tests are enabled via `enable_testing()` in CMake, making use of CTest to organize the test cases effectively.
+
+Overall, our development process is comprehensive, integrating modern C++ practices, effective library management, and thorough testing strategies to deliver a robust and reliable traffic light management system.
