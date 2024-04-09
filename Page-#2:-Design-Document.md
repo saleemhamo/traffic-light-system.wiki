@@ -104,13 +104,7 @@
 
 ---
 
-# 4. Sequence Diagrams
-
-Sequence diagrams depict the sequence of operations in the traffic light control system, outlining the flow of control from one component to another.
-
----
-
-# 5. Class Diagrams
+# 4. Class Diagrams
 
 Class diagrams provide an overview of the system's structure, showing the classes, their attributes, and the relationships between them.
 
