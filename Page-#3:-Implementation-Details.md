@@ -2,16 +2,23 @@
 
 The hardware setup steps are detailed below:
 
-The goal is to mimic the Traffic light systems in the United Kingdom:
+The goal is to mimic the Traffic light systems in the United Kingdom, and the components below were used:
+* Raspberry Pi
 * 2 LEDs red and green for the pedestrian traffic light system
 * 3 LEDs red, yellow and green for the car traffic light system, 
-* push button to switch between state (i.e. permission to proceed for the pedestrians and stopping the vehicles).
-* 2 ultrasonic sensors to mimic 
-* buzzer along 3 small red LEDs acting as the warning signal when the emergency state fires 
+* push button to switch between states (i.e. permission to proceed for the pedestrians and stopping the vehicles).
 
-However, to make this traffic system smart, throughout the operation of the traffic light system, the checking system ultrasonic sensors are employed to detect motion and a camera to identify the cars (to make sure that the motion detected is a car’s). The ultrasonic sensors are always on to check if a pedestrian is crossing the road, and if there is a car picked up by the ultrasonic sensor and the camera, the warning system made up of red LEDs and a buzzer to alarm the pedestrian visually and aurally are activated to avoid missing the alarms if the pedestrian is looking at his phone or has earbuds or headphones on. At the same time, the cars' traffic light system turns to the warning phase (yellow) and then the stopping phase (red). The following steps are implemented to develop the hardware for this project.
+However, to make this traffic system smart, throughout the operation of the traffic light system, the checking system ultrasonic sensors are employed to detect motion and a camera to identify the cars (to make sure that the motion detected is a car’s). The ultrasonic sensors are always on to check if a pedestrian is crossing the road, and if there is a car picked up by the ultrasonic sensor and the camera, the warning system made up of red LEDs and a buzzer to alarm the pedestrian visually and aurally are activated to avoid missing the alarms if the pedestrian is looking at his phone or has earbuds or headphones on. At the same time, the cars' traffic light system turns to the warning phase (yellow) and then the stopping phase (red). 
 
-Firstly, the pinouts used were based on the first generation of Raspberry Pi model and the library used and was obtained from the [Raspberry Pi GPIO pinout guide](https://pinout.xyz/). The table below provides the  
+Hence, the following components were added:
+
+* 2 ultrasonic sensors for detecting pedestrians and cars
+* buzzer for aurally warning the pedestrians
+* 3 small red LEDs for visually warning the pedestrians
+
+The following steps are implemented to develop the hardware for this project.
+
+Firstly, the pinouts used were based on the first generation of the Raspberry Pi model and the library used was obtained from the [Raspberry Pi GPIO pinout guide](https://pinout.xyz/). The table below provides the  
 
 ![image](https://github.com/saleemhamo/traffic-light-system/assets/147757303/a1faf4b0-2760-47ac-aee5-ddcae4f1f719)
 
