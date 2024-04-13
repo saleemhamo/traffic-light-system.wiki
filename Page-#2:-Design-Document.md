@@ -1,3 +1,7 @@
+
+![System (1)](https://github.com/saleemhamo/traffic-light-system/assets/55649338/e1ef8a7b-e5e9-42c1-8e82-36b23b1a1fb8)
+
+
 # 1. UML Use Case Diagrams
 
 ## Actors
