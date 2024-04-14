@@ -18,7 +18,7 @@ Hence, the following components were added:
 
 The following steps are implemented to develop the hardware for this project.
 
-Firstly, the pinouts used were based on the first generation of the Raspberry Pi model and the library used was obtained from the [Raspberry Pi GPIO pinout guide](https://pinout.xyz/). The table below provides the  
+Firstly, the pinouts used were based on the first generation of the Raspberry Pi model and the library used was obtained from the [Raspberry Pi GPIO pinout guide](https://pinout.xyz/). The table below provides the overview of pin-out legend:  
 
 ![image](https://github.com/saleemhamo/traffic-light-system/assets/147757303/a1faf4b0-2760-47ac-aee5-ddcae4f1f719)
 
