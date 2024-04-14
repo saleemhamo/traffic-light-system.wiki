@@ -2,12 +2,14 @@
 
 The hardware setup steps are detailed below:
 
-The goal is to mimic the Traffic light systems in the United Kingdom, and the components below were used:
+The goal is to mimic the Traffic light systems in the United Kingdom, and the components below were used in the final product:
 * Raspberry Pi B+ v1.2
 * 2 LEDs: red and green for the pedestrian traffic light system
 * 3 LEDs: red, yellow and green for the car traffic light system
+* 2 HC-SR04 ultrasonic sensors for motion detection and calibration for each traffic light system
 * push button to switch between states (i.e. permission to proceed for the pedestrians and stopping the vehicles)
 * buzzer and 3 small warning LEDs to trigger the alarm when conditions are not safe for pedestrian crossing
+* camera module v1.3 5MP for scanning the surroundings and feed data for accurate safety trigger detentions
 
 However, to make this traffic system smart, throughout the operation of the traffic light system, the checking system ultrasonic sensors are employed to detect motion and a camera to identify the cars (to make sure that the motion detected is a car’s). The ultrasonic sensors are always on to check if a pedestrian is crossing the road, and if there is a car picked up by the ultrasonic sensor and the camera, the warning system made up of red LEDs and a buzzer to alarm the pedestrian visually and aurally are activated to avoid missing the alarms if the pedestrian is looking at his phone or has earbuds or headphones on. At the same time, the cars' traffic light system turns to the warning phase (yellow) and then the stopping phase (red). 
 
