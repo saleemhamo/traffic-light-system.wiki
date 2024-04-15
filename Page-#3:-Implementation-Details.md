@@ -66,3 +66,4 @@ One of the pivotal features of CrossGuard is its integration with **Firebase and
 
 By employing these libraries, CrossGuard ensures a high level of functionality and adaptability, necessary for modern traffic management systems.
 
+## How to install
