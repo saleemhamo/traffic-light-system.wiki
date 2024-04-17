@@ -8,7 +8,7 @@ The Traffic Light Control System aims to develop an advanced real-time responsiv
 
 The purpose of this document is to provide a comprehensive overview of the Traffic Light Control System project, including its objectives, methodologies, and phases. It serves as a guideline for project implementation and ensures that all team members have a clear understanding of the project's goals and requirements.
 
----
+
 ---
 
 ## 1.2 Project Phases
@@ -37,6 +37,5 @@ Deployment involves installing the traffic light control system at designated lo
 
 This final phase involves regular maintenance and updates to the system, as well as providing support to address any issues that arise during operation.
 
----
----
+
 
