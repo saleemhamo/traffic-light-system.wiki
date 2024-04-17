@@ -7,7 +7,7 @@
 ## Actors
 1. **Main System (Central Controller)**
 2. **Cars Traffic Light System**
-3. **Pedestrians Traffic Light System**
+3. **Pedestrian Traffic Light System**
 4. **Checking System**
 5. **Warning System**
 6. **Pedestrians**
@@ -106,11 +106,3 @@
 - **Alert for Safety**
   - *As the Warning System, I want to issue alerts when pedestrians are in danger or crossing unsafely so that I can prevent accidents and encourage safe crossing practices.*
 
----
-
-# 4. Class Diagrams
-
-Class diagrams provide an overview of the system's structure, showing the classes, their attributes, and the relationships between them.
-
----
----
